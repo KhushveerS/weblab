@@ -1,0 +1,81 @@
+<section class="dashboard" id="dashboard">
+    <div class="container">
+        <div class="section-title">
+            <h2>Live Weather & Disaster Dashboard</h2>
+            <p>Real-time monitoring with AI-powered insights for your safety and planning</p>
+        </div>
+        
+        <div class="dashboard-container">
+            <div class="map-container">
+                <div id="map"></div>
+            </div>
+            
+            <div class="ai-assistant">
+                <div class="ai-header">
+                    <div class="ai-icon">
+                        <i class="fas fa-robot"></i>
+                    </div>
+                    <h3>AI Weather Assistant</h3>
+                </div>
+                
+                <div class="chat-container" id="chat-container">
+                    <div class="chat-message ai-message">
+                        <p>Hello! I'm your AI weather assistant. Ask me anything about today's weather, planning outdoor activities, or disaster alerts in your area.</p>
+                    </div>
+                </div>
+                
+                <div class="input-container">
+                    <input type="text" id="user-input" placeholder="Ask natural questions like 'Plan a picnic?'">
+                    <button id="send-btn"><i class="fas fa-paper-plane"></i></button>
+                </div>
+                
+                <div class="quick-prompts">
+                    <p style="margin: 15px 0 10px; font-size: 0.9rem; color: var(--gray);">Quick prompts:</p>
+                    <div style="display: flex; gap: 10px; flex-wrap: wrap;">
+                        <button class="prompt-btn" data-prompt="Plan a picnic?">Plan a picnic</button>
+                        <button class="prompt-btn" data-prompt="Is it safe to cycle tonight?">Cycling safety</button>
+                        <button class="prompt-btn" data-prompt="How should I set my AC?">AC settings</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="weather-cards">
+            <div class="weather-card">
+                <i class="fas fa-temperature-high"></i>
+                <h4>Temperature</h4>
+                <div class="value" id="temp-value">24°C</div>
+            </div>
+            <div class="weather-card">
+                <i class="fas fa-tint"></i>
+                <h4>Humidity</h4>
+                <div class="value" id="humidity-value">65%</div>
+            </div>
+            <div class="weather-card">
+                <i class="fas fa-wind"></i>
+                <h4>Wind Speed</h4>
+                <div class="value" id="wind-value">12 km/h</div>
+            </div>
+            <div class="weather-card">
+                <i class="fas fa-sun"></i>
+                <h4>UV Index</h4>
+                <div class="value" id="uv-value">4</div>
+            </div>
+            <div class="weather-card">
+                <i class="fas fa-cloud-rain"></i>
+                <h4>Rain Chance</h4>
+                <div class="value" id="rain-value">20%</div>
+            </div>
+            <div class="weather-card">
+                <i class="fas fa-leaf"></i>
+                <h4>Air Quality</h4>
+                <div class="value" id="air-value">Good</div>
+            </div>
+        </div>
+        
+       <!-- Replace the existing disaster-alerts section with this -->
+        <div class="disaster-alerts" id="disaster-alerts">
+                <!-- Alerts will be dynamically inserted here -->
+            </div>
+    </div>
+</section>
